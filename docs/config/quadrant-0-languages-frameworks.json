@@ -256,42 +256,42 @@
       "label": "Recharts",
       "ring": 0,
       "active": true,
-      "moved": 0,
+      "moved": 2,
       "link": "https://recharts.org/"
     },
     {
       "label": "JavaScript",
       "ring": 0,
       "active": true,
-      "moved": 0,
+      "moved": 2,
       "link": "https://developer.mozilla.org/docs/Web/JavaScript"
     },
     {
       "label": "pandas",
       "ring": 0,
       "active": true,
-      "moved": 0,
+      "moved": 2,
       "link": "https://pandas.pydata.org/"
     },
     {
       "label": "Leaflet",
       "ring": 0,
       "active": true,
-      "moved": 0,
+      "moved": 2,
       "link": "https://leafletjs.com/"
     },
     {
       "label": "Docling",
       "ring": 0,
       "active": true,
-      "moved": 0,
+      "moved": 2,
       "link": "https://docling-project.github.io/docling/"
     },
     {
       "label": "Kotlin",
       "ring": 1,
       "active": true,
-      "moved": 0,
+      "moved": 2,
       "link": "https://kotlinlang.org/"
     }
   ]

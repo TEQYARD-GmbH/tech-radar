@@ -125,7 +125,7 @@
       "label": "MQTT",
       "ring": 0,
       "active": true,
-      "moved": 0,
+      "moved": 2,
       "link": "https://mqtt.org/"
     }
   ]
