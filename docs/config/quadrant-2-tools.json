@@ -47,7 +47,7 @@
       "label": "Python Ruff",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://docs.astral.sh/ruff/"
     },
     {
@@ -60,7 +60,7 @@
       "label": "Python pytest",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://docs.pytest.org/"
     },
     {
@@ -91,7 +91,7 @@
       "label": "pgvector",
       "ring": 0,
       "active": true,
-      "moved": 1,
+      "moved": 0,
       "link": "https://github.com/pgvector/pgvector"
     },
     {
@@ -135,14 +135,14 @@
       "label": "Kustomize",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://kustomize.io/"
     },
     {
       "label": "Minikube",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://minikube.sigs.k8s.io/"
     },
     {
@@ -156,84 +156,84 @@
       "label": "Trivy",
       "ring": 0,
       "active": true,
-      "moved": 1,
+      "moved": 0,
       "link": "https://trivy.dev/"
     },
     {
       "label": "Testcontainers",
       "ring": 0,
       "active": true,
-      "moved": 1,
+      "moved": 0,
       "link": "https://testcontainers.com/"
     },
     {
       "label": "Dependabot",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://docs.github.com/code-security/dependabot"
     },
     {
       "label": "pre-commit",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://pre-commit.com/"
     },
     {
       "label": "ESLint & Prettier",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://eslint.org/"
     },
     {
       "label": "Vitest",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://vitest.dev/"
     },
     {
       "label": "Playwright",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://playwright.dev/"
     },
     {
       "label": "Storybook",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://storybook.js.org/"
     },
     {
       "label": "OpenTelemetry",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://opentelemetry.io/"
     },
     {
       "label": "Prometheus",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://prometheus.io/"
     },
     {
       "label": "Grafana",
       "ring": 1,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://grafana.com/"
     },
     {
       "label": "Sentry",
       "ring": 1,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://sentry.io/"
     },
     {
@@ -247,7 +247,7 @@
       "label": "RabbitMQ",
       "ring": 1,
       "active": true,
-      "moved": 1,
+      "moved": 0,
       "link": "https://www.rabbitmq.com/"
     },
     {
@@ -260,119 +260,119 @@
       "label": "Jupyter",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://jupyter.org/"
     },
     {
       "label": "MkDocs",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://www.mkdocs.org/"
     },
     {
       "label": "Gradle",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://gradle.org/"
     },
     {
       "label": "Alembic",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://alembic.sqlalchemy.org/"
     },
     {
       "label": "Jest",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://jestjs.io/"
     },
     {
       "label": "pnpm",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://pnpm.io/"
     },
     {
       "label": "oxlint",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://oxc.rs/docs/guide/usage/linter.html"
     },
     {
       "label": "Redis",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://redis.io/"
     },
     {
       "label": "PostGIS",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://postgis.net/"
     },
     {
       "label": "Helm",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://helm.sh/"
     },
     {
       "label": "React Testing Library",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://testing-library.com/docs/react-testing-library/intro/"
     },
     {
       "label": "Style Dictionary",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://styledictionary.com/"
     },
     {
       "label": "Grafana Loki",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://grafana.com/oss/loki/"
     },
     {
       "label": "Certbot",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://certbot.eff.org/"
     },
     {
       "label": "JUnit",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://junit.org/"
     },
     {
       "label": "ClamAV",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://www.clamav.net/"
     },
     {
       "label": "WireMock",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://wiremock.org/"
     }
   ]

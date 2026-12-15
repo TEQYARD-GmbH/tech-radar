@@ -28,21 +28,21 @@
       "label": "Tailwind CSS",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://tailwindcss.com/"
     },
     {
       "label": "Radix UI",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://www.radix-ui.com/"
     },
     {
       "label": "TanStack Query",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://tanstack.com/query"
     },
     {
@@ -75,14 +75,14 @@
       "label": "Python SQLAlchemy",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://www.sqlalchemy.org/"
     },
     {
       "label": "Python OpenAI SDK",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://github.com/openai/openai-python"
     },
     {
@@ -116,28 +116,28 @@
       "label": "React Native",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://reactnative.dev/"
     },
     {
       "label": "Next.js",
       "ring": 0,
       "active": true,
-      "moved": 1,
+      "moved": 0,
       "link": "https://nextjs.org/"
     },
     {
       "label": "Zustand",
       "ring": 1,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://zustand.docs.pmnd.rs/"
     },
     {
       "label": "PyTorch",
       "ring": 1,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://pytorch.org/"
     },
     {
@@ -158,7 +158,7 @@
       "label": "Java Spring AI",
       "ring": 1,
       "active": true,
-      "moved": 1,
+      "moved": 0,
       "link": "https://spring.io/projects/spring-ai"
     },
     {
@@ -172,126 +172,126 @@
       "label": "Java",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://www.java.com/"
     },
     {
       "label": "Zod",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://zod.dev/"
     },
     {
       "label": "React Hook Form",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://react-hook-form.com/"
     },
     {
       "label": "i18next",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://www.i18next.com/"
     },
     {
       "label": "Keycloakify",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://www.keycloakify.dev/"
     },
     {
       "label": "React Router",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://reactrouter.com/"
     },
     {
       "label": "Node.js",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://nodejs.org/"
     },
     {
       "label": "Hibernate",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://hibernate.org/"
     },
     {
       "label": "shadcn/ui",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://ui.shadcn.com/"
     },
     {
       "label": "Hugging Face Transformers",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://huggingface.co/docs/transformers"
     },
     {
       "label": "Tauri",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://tauri.app/"
     },
     {
       "label": "Express",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://expressjs.com/"
     },
     {
       "label": "Recharts",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://recharts.org/"
     },
     {
       "label": "JavaScript",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://developer.mozilla.org/docs/Web/JavaScript"
     },
     {
       "label": "pandas",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://pandas.pydata.org/"
     },
     {
       "label": "Leaflet",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://leafletjs.com/"
     },
     {
       "label": "Docling",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://docling-project.github.io/docling/"
     },
     {
       "label": "Kotlin",
       "ring": 1,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://kotlinlang.org/"
     }
   ]
