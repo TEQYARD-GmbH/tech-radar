@@ -353,6 +353,27 @@
       "active": true,
       "moved": 2,
       "link": "https://certbot.eff.org/"
+    },
+    {
+      "label": "JUnit",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://junit.org/"
+    },
+    {
+      "label": "ClamAV",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://www.clamav.net/"
+    },
+    {
+      "label": "WireMock",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://wiremock.org/"
     }
   ]
 }
