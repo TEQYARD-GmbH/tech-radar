@@ -29,26 +29,26 @@
       "label": "Conventional Commits",
       "ring": 0,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://www.conventionalcommits.org/"
     },
     {
       "label": "SBOM",
       "ring": 0,
       "active": true,
-      "moved": 1
+      "moved": 0
     },
     {
       "label": "AI-assisted development",
       "ring": 0,
       "active": true,
-      "moved": 2
+      "moved": 0
     },
     {
       "label": "Model Context Protocol",
       "ring": 1,
       "active": true,
-      "moved": 2,
+      "moved": 0,
       "link": "https://modelcontextprotocol.io/"
     }
   ]
