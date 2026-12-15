@@ -120,6 +120,13 @@
       "active": true,
       "moved": 2,
       "link": "https://cloud.google.com/"
+    },
+    {
+      "label": "MQTT",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://mqtt.org/"
     }
   ]
 }
